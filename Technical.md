@@ -1,4 +1,4 @@
-* [[Sites for reference]]
+* [[Sites]]
 * [[Backend]]
   * [[Java]]
   * [[Kotlin]]
