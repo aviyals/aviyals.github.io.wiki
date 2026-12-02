@@ -1,7 +1,4 @@
-<table>
-  <tr><td>[[Sites]]</td></tr>
-</table>
-
+"Sites":Sit
 
 
 
